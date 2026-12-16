@@ -1,11 +1,15 @@
 ---
 name: wechat-relationship-analysis
-description: Analyze authorized WeChat chat exports for self-patterns in relationships, relationship meaning, conversation dynamics, emotional triggers, boundaries, practical reply suggestions, and durable Obsidian/Markdown relationship notes. Use when the user provides WeChat/Weixin chat records or asks to go from exporting/downloading chats, selecting conversations or date ranges, reverse-analyzing who they are in a relationship, understanding what a relationship means to them, producing chat advice, or saving reusable relationship knowledge and phrase frameworks.
+description: "Analyze authorized WeChat chat exports for relationship patterns, emotional triggers, boundaries and respectful reply suggestions. Use for 微信聊天分析, conversation dynamics or saving relationship notes; distinguish interpretation from fact and follow the requested privacy and writing scope."
 ---
 
 # Emotion
 
 Use this skill to turn authorized WeChat chat exports into self-understanding, emotional pattern insight, relationship insight, practical conversation guidance, and durable personal knowledge. Work only with chats the user owns or is explicitly allowed to analyze.
+
+## Maintenance Source
+
+In this knowledge vault, `AI项目/emotion-skill/SKILL.md` is the maintenance source and `.agents/skills/wechat-relationship-analysis/SKILL.md` is the installed copy. Update them together and compare their content; do not independently edit or delete either copy. This convention does not authorize syncing global installations.
 
 ## Safety Boundary
 
